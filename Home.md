@@ -1,1 +1,1 @@
-Welcome to the bitmonero wiki!
+Welcome to the monero wiki!
