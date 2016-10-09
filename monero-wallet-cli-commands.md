@@ -1,4 +1,4 @@
-# simplewallet commands
+# monero-wallet-cli commands
 
 ## Motivation
 * Avoid too many top-level commands.
