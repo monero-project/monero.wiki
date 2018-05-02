@@ -1,6 +1,6 @@
 Welcome to the Monero wiki!
 
-# Getting Started
+ Getting Started
 
 To know more about the basic concepts of Monero visit the Monero homepage over at https://getmonero.org/home. Here is monero white paper https://monerobase.com/w/images/d/d0/CryptonoteWhitepaper.pdf for deeper understanding. 
 
