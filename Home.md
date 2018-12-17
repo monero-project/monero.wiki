@@ -1,4 +1,4 @@
-# PoC hackerone // mkzreport@gmail.com
+
 
 
 Welcome to the Monero wiki!
